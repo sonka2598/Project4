@@ -14,6 +14,5 @@ int main()
         std::cin >> i;
         sum += i;
     }
-    std::cout << "Сумма: ";
-    std::cout << sum;
+    std::cout << "Сумма: " << sum;
 }
